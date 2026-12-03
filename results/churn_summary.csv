@@ -1,0 +1,11 @@
+comparison,cohort,customers,churned,churn_pct
+Overall,All customers,5000,3005,60.10
+Subscription type,Basic,1967,1185,60.24
+Subscription type,Premium,1013,598,59.03
+Subscription type,Standard,2020,1222,60.50
+Payment method,Credit Card,2555,1505,58.90
+Payment method,Crypto,245,153,62.45
+Payment method,Debit Card,1461,891,60.99
+Payment method,PayPal,739,456,61.71
+Support calls,0-4,2440,1354,55.49
+Support calls,5+,2560,1651,64.49
