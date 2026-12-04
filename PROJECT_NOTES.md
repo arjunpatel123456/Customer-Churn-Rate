@@ -1,5 +1,5 @@
 # Project notes
 
-Arjun Patel maintains this portfolio project. AI assistance was used in parts of the reproducibility and documentation work, including validation and explanation of the results.
+This is my project. Parts of the checking and write-up were AI-assisted, including the validation and the explanation of the results.
 
-The reported rates and cohort counts come from the committed dataset. Run `python analysis.py` from the repository root to check them against the [saved results](results/churn_summary.csv).
+All the rates and counts come from the CSV in this repository. Run `python analysis.py` from the repository root to check them against the [saved results](results/churn_summary.csv).
