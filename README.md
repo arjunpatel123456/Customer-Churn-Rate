@@ -1,6 +1,6 @@
 # Customer churn analysis
 
-Which customer groups have the highest churn rates? This analysis uses Python and SQLite to compare subscription plans, payment methods and support-call volumes across 5,000 customer records.
+I used 5,000 customer records to check whether people who called support more often were also more likely to leave. I ran the comparisons in Python and SQLite and checked how churn varied by subscription plan and payment method too.
 
 [See the results](#results) · [Run the analysis](#reproduce-the-analysis) · [View the output CSV](results/churn_summary.csv)
 
@@ -22,7 +22,7 @@ Which customer groups have the highest churn rates? This analysis uses Python an
 | Support calls | 0–4 | 1,354 / 2,440 | 55.49% |
 | Support calls | 5 or more | 1,651 / 2,560 | 64.49% |
 
-Churn rates differ by less than 1.5 percentage points across subscription plans. Crypto has the highest observed rate among payment methods and the smallest sample (245 customers). The support-call gap is the clearest lead for a follow-up analysis by tenure and subscription plan.
+Churn rates differ by less than 1.5 percentage points across subscription plans. Crypto has the highest observed rate among payment methods and the smallest sample (245 customers). I’d check next whether the gap holds for customers on similar plans who have been with the service for a similar length of time.
 
 ## Data and metric
 
