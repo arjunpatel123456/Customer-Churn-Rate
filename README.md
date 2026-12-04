@@ -1,6 +1,8 @@
 # Customer churn analysis
 
-An exploratory analysis of 5,000 customer records using Python and SQLite. The aim is to measure churn in the sample and identify cohorts worth investigating.
+Which customer groups have the highest churn rates? This analysis uses Python and SQLite to compare subscription plans, payment methods and support-call volumes across 5,000 customer records.
+
+[See the results](#results) · [Run the analysis](#reproduce-the-analysis) · [View the output CSV](results/churn_summary.csv)
 
 ## Results
 
@@ -20,7 +22,7 @@ An exploratory analysis of 5,000 customer records using Python and SQLite. The a
 | Support calls | 0–4 | 1,354 / 2,440 | 55.49% |
 | Support calls | 5 or more | 1,651 / 2,560 | 64.49% |
 
-Rates are within about 1.5 percentage points across the three plans. Crypto has the highest observed payment-method rate and the smallest group. The support-call result gives a concrete follow-up question. Does the gap persist among customers with similar tenure and subscription plans?
+Churn rates differ by less than 1.5 percentage points across subscription plans. Crypto has the highest observed rate among payment methods and the smallest sample (245 customers). The support-call gap is the clearest lead for a follow-up analysis by tenure and subscription plan.
 
 ## Data and metric
 
@@ -47,4 +49,4 @@ The [summary query](customer-churn-analysis%285%29/sql_queries/portfolio_summary
 | [analysis.py](analysis.py) | Validates the dataset and runs the analysis. |
 | [Verified results CSV](results/churn_summary.csv) | Checked output for the supplied 5,000 records. |
 | [Historical charts](customer-churn-analysis%285%29/images) | Original project visuals retained for reference. Use the checked figures above for this version. |
-
+| [Project notes](PROJECT_NOTES.md) | Development and validation notes. |
